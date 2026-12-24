@@ -1,0 +1,10 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# local secrets and env
+.env
+.env.local
